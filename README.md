@@ -2,10 +2,6 @@
 
 This project is a C-based automated exam generator designed to create unique exam booklets from a question bank. It randomizes both the selection and order of questions, as well as the order of multiple-choice options, ensuring that every generated booklet is distinct.
 
-## Author
-- **Name:** Ege Germen
-- **Student ID:** 220201039
-
 ## Key Features
 - **Question Banking:** Loads a large set of questions from a structured text file (`sample.txt`).
 - **Randomization:** 
